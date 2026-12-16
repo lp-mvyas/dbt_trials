@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: customer_city_summary
+    description: "Customer counts and share grouped by city and country"
+    columns:
+      - name: country
+        data_tests:
+          - not_null
+      - name: total_customers
+        data_tests:
+          - not_null
+      - name: customer_percentage
+        data_tests:
+          - not_null
+
+  - name: customer_country_summary
+    description: "Customer and city counts grouped by country"
+    columns:
+      - name: country
+        data_tests:
+          - unique
+          - not_null
+      - name: total_customers
+        data_tests:
+          - not_null
+      - name: total_cities
+        data_tests:
+          - not_null
+
+  - name: customer_email_domains
+    description: "Customer counts grouped by email domain"
+    columns:
+      - name: email_domain
+        data_tests:
+          - unique
+          - not_null
+      - name: total_customers
+        data_tests:
+          - not_null
