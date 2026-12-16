@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: customers
+    description: "Core customer table with validated and deduplicated customer data"
+
+    columns:
+      - name: customer_id
+        description: "Unique customer identifier"
+        data_tests:
+          - unique
+          - not_null
+
+      - name: email
+        data_tests:
+          - not_null
+
+      - name: country
+        data_tests:
+          - not_null

@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: ecommerce_raw
+    tags: ["source"]
+    database: ECOMMERCE_DB
+    schema: RAW
+
+    tables:
+      - name: customers_s3
+        identifier: CUSTOMERS_S3
+        description: "Raw customer data loaded from S3 using Matillion(Maia)"

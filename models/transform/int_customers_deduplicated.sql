@@ -1,12 +1,3 @@
-{{
-    config(
-        materialized='table',
-        database='ECOMMERCE_DB',
-        schema='INTERMEDIATE',
-        alias='INT_CUSTOMERS_DEDUPLICATED'
-    )
-}}
-
 WITH ranked_customers AS (
 
     SELECT

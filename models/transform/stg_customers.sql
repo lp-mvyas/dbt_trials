@@ -1,12 +1,3 @@
-{{
-    config(
-        materialized='table',
-        database='ECOMMERCE_DB',
-        schema='STAGING',
-        alias='STG_CUSTOMERS'
-    )
-}}
-
 WITH source_data AS (
 
     SELECT
